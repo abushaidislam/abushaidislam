@@ -97,11 +97,11 @@
       <rect x="475" y="325" width="350" height="10" rx="2" />
     </clipPath>
     <g class="lang-bar" clip-path="url(#bar-clip)">
-      <rect x="475.0" y="325" width="205.9" height="10" fill="#3178c6" />
-      <rect x="680.9" y="325" width="81.2" height="10" fill="#fcb32c" />
-      <rect x="762.1" y="325" width="34.0" height="10" fill="#f1e05a" />
-      <rect x="796.2" y="325" width="13.9" height="10" fill="#3572A5" />
-      <rect x="810.0" y="325" width="12.5" height="10" fill="#663399" />
+      <rect x="475.0" y="325" width="206.6" height="10" fill="#3178c6" />
+      <rect x="681.6" y="325" width="80.8" height="10" fill="#fcb32c" />
+      <rect x="762.4" y="325" width="33.8" height="10" fill="#f1e05a" />
+      <rect x="796.3" y="325" width="13.8" height="10" fill="#3572A5" />
+      <rect x="810.1" y="325" width="12.5" height="10" fill="#663399" />
     </g>
 
     <!-- Language Legend -->
@@ -109,12 +109,12 @@
       <g transform="translate(475, 365)">
         <rect x="0" y="-9" width="8" height="8" rx="1.5" fill="#3178c6" />
         <text x="16" y="0" fill="#e6edf3" font-size="12" font-weight="600">TypeScript</text>
-        <text x="105" y="0" class="mono" fill="#8b949e" font-size="11.5" font-weight="600">58.8%</text>
+        <text x="105" y="0" class="mono" fill="#8b949e" font-size="11.5" font-weight="600">59.0%</text>
       </g>
       <g transform="translate(660, 365)">
         <rect x="0" y="-9" width="8" height="8" rx="1.5" fill="#fcb32c" />
         <text x="16" y="0" fill="#e6edf3" font-size="12" font-weight="600">MDX</text>
-        <text x="105" y="0" class="mono" fill="#8b949e" font-size="11.5" font-weight="600">23.2%</text>
+        <text x="105" y="0" class="mono" fill="#8b949e" font-size="11.5" font-weight="600">23.1%</text>
       </g>
       <g transform="translate(475, 389)">
         <rect x="0" y="-9" width="8" height="8" rx="1.5" fill="#f1e05a" />
@@ -124,7 +124,7 @@
       <g transform="translate(660, 389)">
         <rect x="0" y="-9" width="8" height="8" rx="1.5" fill="#3572A5" />
         <text x="16" y="0" fill="#e6edf3" font-size="12" font-weight="600">Python</text>
-        <text x="105" y="0" class="mono" fill="#8b949e" font-size="11.5" font-weight="600">4.0%</text>
+        <text x="105" y="0" class="mono" fill="#8b949e" font-size="11.5" font-weight="600">3.9%</text>
       </g>
       <g transform="translate(475, 413)">
         <rect x="0" y="-9" width="8" height="8" rx="1.5" fill="#663399" />
